@@ -1,4 +1,4 @@
-`Events` is like multicast [delegates](./Delegates) in public. This script create an event that can be call by other classes (public and static).
+`Events` is like multicast [delegates](Delegates) in public. This script create an event that can be call by other classes (public and static).
 ```C#
 using UnityEngine;
 using System.Collections;
