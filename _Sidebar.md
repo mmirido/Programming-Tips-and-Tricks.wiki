@@ -1,6 +1,6 @@
-### [Homepage](.)
+### [Homepage]()
 
-### [C/C++](.)
+### [C/C++]()
 
 <details>
   <summary>Click to expand!</summary>
@@ -8,7 +8,7 @@
   * [Pointer Cheat Sheet](./Pointer-Cheat-Sheet)
 </details>
 
-### [C#](.)
+### [C#]()
 
 <details>
   <summary>Click to expand!</summary>
