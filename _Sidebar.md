@@ -2,6 +2,6 @@
 
 ### [C/C++](.)
 
- * [Pointer Cheat Sheet](./%5BC%5D-Pointer-Cheat-Sheet)
+ * [Pointer Cheat Sheet](./Pointer-Cheat-Sheet)
 
 ### [C#](.)
