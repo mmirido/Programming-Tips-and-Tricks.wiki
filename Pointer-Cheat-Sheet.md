@@ -171,4 +171,4 @@ The ++ operator is used above, though any math operation can be substituted.
 
 # Claim
 
-Credit: [Pointer Cheat Sheet](https://c-for-dummies.com/caio/pointer-cheatsheet.php) from [c-for-dummies](https://c-for-dummies.com)
+Credits: [Pointer Cheat Sheet](https://c-for-dummies.com/caio/pointer-cheatsheet.php) from [c-for-dummies](https://c-for-dummies.com)
