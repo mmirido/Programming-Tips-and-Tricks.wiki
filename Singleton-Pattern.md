@@ -1,4 +1,4 @@
-This is super lazy way (easiest too) to create a `Singleton` in C#
+Singleton Pattern in C#
 
 ```C#
 public sealed class ClassName
@@ -13,5 +13,18 @@ public sealed class ClassName
     #endregion
 }
 ```
+In C# 10.0 or above we can use even less code:
+```C#
+public sealed class ClassName
+{
+    #region Singleton
+    private static readonly Lazy<ClassName> lazy = new(() => new ClassName());
+    public static ClassName Instance => lazy.Value;
+    #endregion
 
+    #region Constructor
+    private ClassName() { }
+    #endregion
+}
+```
 Credits: An [article](https://csharpindepth.com/articles/singleton) from [C# in Depth](https://csharpindepth.com)
